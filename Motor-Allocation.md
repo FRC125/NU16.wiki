@@ -1,6 +1,5 @@
 ## Drivetrain
-leftDrive = CANTalon()
-
+leftDrive = CANTalon()  
 rightDrive = CANTalon()
 
 ## Intake
