@@ -22,3 +22,9 @@
 *  Shooter Solenoid 4B = Port 7
 *  Hood Solenoid A = Port 8 
 *  Hood Solenoid B = Port 9
+
+**OI**
+*  Driver Pad = Port 0
+*  Intake Ball Button = Port 0
+*  Output Ball Button = Port 0
+*  Ball Pusher Piston = Port 0
