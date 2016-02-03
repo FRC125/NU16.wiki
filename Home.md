@@ -17,6 +17,25 @@ Nutrons: http://nutrons.com
 
 ## Commands
 ### Drivetrain
+[TurnToAngleCmd](https://github.com/FRC125/NU16/wiki/TurnToAngleCmd)  
+[DriveDistanceCmd](https://github.com/FRC125/NU16/wiki/DriveDistanceCmd)  
+[TankDriveCmd](https://github.com/FRC125/NU16/wiki/TankDriveCmd)  
+[DriveMotionProfileCmd](https://github.com/FRC125/NU16/wiki/DriveMotionProfileCmd)  
+[DrivePathCmd](https://github.com/FRC125/NU16/wiki/DrivePathCmd)  
+
 ### Intake
+[IntakeBallCmd](https://github.com/FRC125/NU16/wiki/IntakeBallCmd)  
+[OutputBallCmd](https://github.com/FRC125/NU16/wiki/OutputBallCmd)  
+[DeployJawCmd](https://github.com/FRC125/NU16/wiki/DeployJawCmd)  
+[RetractJawCmd](https://github.com/FRC125/NU16/wiki/RetractJawCmd)  
+[StopIntakeMotorCmd](https://github.com/FRC125/NU16/wiki/StopIntakeMotorCmd)  
+
 ### Shooter
+[MoveArmToPositionCmd](https://github.com/FRC125/NU16/wiki/MoveArmToPositionCmd)  
+[DeployHoodCmd](https://github.com/FRC125/NU16/wiki/DeployHoodCmd)  
+[RetractHoodCmd](https://github.com/FRC125/NU16/wiki/RetractHoodCmd)  
+[DeployShooterCmd](https://github.com/FRC125/NU16/wiki/DeployShooterCmd)  
+[RetractShooterCmd](https://github.com/FRC125/NU16/wiki/RetractShooterCmd)  
+[ShootBallCmd](https://github.com/FRC125/NU16/wiki/ShootBallCmd)  
+
 ### Elevator
