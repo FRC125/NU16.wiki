@@ -10,7 +10,10 @@ Nutrons: http://nutrons.com
 [Operator Actions](https://github.com/FRC125/NU16/wiki/Operator-Actions)
 
 ## Subsystems
-[Drivetrain](https://github.com/FRC125/NU14/wiki/Drivetrain)
+[Drivetrain](https://github.com/FRC125/NU16/wiki/Drivetrain)  
+[Intake](https://github.com/FRC125/NU16/wiki/Intake)  
+[Shooter](https://github.com/FRC125/NU16/wiki/Shooter)  
+[Elevator](https://github.com/FRC125/NU16/wiki/Elevator)  
 
 ## Commands
 ### Drivetrain
