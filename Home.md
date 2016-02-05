@@ -28,7 +28,9 @@ Nutrons: http://nutrons.com
 [OutputBallCmd](https://github.com/FRC125/NU16/wiki/OutputBallCmd)  
 [DeployJawCmd](https://github.com/FRC125/NU16/wiki/DeployJawCmd)  
 [RetractJawCmd](https://github.com/FRC125/NU16/wiki/RetractJawCmd)  
-[StopIntakeMotorCmd](https://github.com/FRC125/NU16/wiki/StopIntakeMotorCmd)  
+[StopIntakeMotorCmd](https://github.com/FRC125/NU16/wiki/StopIntakeMotorCmd) 
+[IntakeBall](https://github.com/FRC125/NU16/wiki/IntakeBall)
+[SpitBall](https://github.com/FRC125/NU16/wiki/SpitBall)
 
 ### Shooter
 [MoveArmToPositionCmd](https://github.com/FRC125/NU16/wiki/MoveArmToPositionCmd)  
